@@ -47,5 +47,5 @@ React: [appCalculator](https://github.com/Godoy94/appCalculator), [appHunt](http
 
 ## Contato
 
-- LinkedIn: <!-- TODO: link do LinkedIn --> **TODO: link do LinkedIn**
-- E-mail: <!-- TODO: e-mail de contato --> **TODO: e-mail de contato**
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-gustavogodoy1994-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gustavogodoy1994/)
+[![E-mail](https://img.shields.io/badge/E--mail-domingues.godoy%40hotmail.com.br-0078D4?style=flat-square&logo=maildotru&logoColor=white)](mailto:domingues.godoy@hotmail.com.br)
