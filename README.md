@@ -175,10 +175,10 @@ Aplicações completas, com TypeScript, testes automatizados e CI no GitHub Acti
 
 - **React 18 + TypeScript:** [react-form-builder](https://github.com/Godoy94/react-form-builder), [react-shift-scheduler](https://github.com/Godoy94/react-shift-scheduler), [react-parking-manager](https://github.com/Godoy94/react-parking-manager), [react-real-estate-finder](https://github.com/Godoy94/react-real-estate-finder), [react-pdv-checkout](https://github.com/Godoy94/react-pdv-checkout), [react-travel-planner](https://github.com/Godoy94/react-travel-planner), [react-admin-backoffice](https://github.com/Godoy94/react-admin-backoffice), [react-finance-dashboard](https://github.com/Godoy94/react-finance-dashboard), [react-ecommerce-store](https://github.com/Godoy94/react-ecommerce-store)
 - **Micro frontends:** [react-microfrontends-shell](https://github.com/Godoy94/react-microfrontends-shell)
-- **React Native + Expo:** [react-native-shopping-list](https://github.com/Godoy94/react-native-shopping-list), [pao-na-maquina](https://github.com/Godoy94/pao-na-maquina)
+- **React Native + Expo:** [react-native-shopping-list](https://github.com/Godoy94/react-native-shopping-list), [web-pao-na-maquina](https://github.com/Godoy94/web-pao-na-maquina)
 - **Angular 22 + Signals:** [angular-condo-portal](https://github.com/Godoy94/angular-condo-portal), [angular-helpdesk-portal](https://github.com/Godoy94/angular-helpdesk-portal), [angular-restaurant-orders](https://github.com/Godoy94/angular-restaurant-orders), [angular-event-tickets](https://github.com/Godoy94/angular-event-tickets), [angular-crm-dashboard](https://github.com/Godoy94/angular-crm-dashboard), [angular-banking-app](https://github.com/Godoy94/angular-banking-app), [angular-inventory-system](https://github.com/Godoy94/angular-inventory-system), [angular-kanban-board](https://github.com/Godoy94/angular-kanban-board)
-- **Vue.js:** [teste-MB](https://github.com/Godoy94/teste-MB)
-- **Java:** [exercisesJava](https://github.com/Godoy94/exercisesJava), [sumNumbersJavaFX](https://github.com/Godoy94/sumNumbersJavaFX), [devChallenge1](https://github.com/Godoy94/devChallenge1)
+- **Vue.js:** [vue-teste-mb](https://github.com/Godoy94/vue-teste-mb)
+- **Java:** [java-exercises](https://github.com/Godoy94/java-exercises), [java-sum-numbers](https://github.com/Godoy94/java-sum-numbers), [react-native-dev-challenge](https://github.com/Godoy94/react-native-dev-challenge)
 - **Testes e CI (GitHub Actions):** todos os projetos React e Angular do portfólio, como [react-pdv-checkout](https://github.com/Godoy94/react-pdv-checkout), [angular-event-tickets](https://github.com/Godoy94/angular-event-tickets) e [react-native-shopping-list](https://github.com/Godoy94/react-native-shopping-list)
 
 ---
@@ -189,14 +189,14 @@ Projetos publicados e disponíveis para abrir direto no navegador:
 
 | Projeto | Descrição | Demo |
 |---|---|---|
-| [clima-app](https://github.com/Godoy94/clima-app) | Clima Agora: previsão do tempo em React | [Abrir demo](https://clima-app-silk.vercel.app) |
-| [financialEducation](https://github.com/Godoy94/financialEducation) | Cálculos de educação financeira em HTML, CSS (Bootstrap 4) e JavaScript | [Abrir demo](https://financial-education-two.vercel.app) |
-| [simple-counter](https://github.com/Godoy94/simple-counter) | Contador simples em HTML | [Abrir demo](https://simple-counter-kohl.vercel.app) |
-| [myDrums](https://github.com/Godoy94/myDrums) | Bateria virtual no navegador em HTML, CSS e JavaScript | [Abrir demo](https://my-drums.vercel.app) |
-| [whatsClone](https://github.com/Godoy94/whatsClone) | Clone do layout do WhatsApp Web em HTML e CSS | [Abrir demo](https://whats-clone-one.vercel.app) |
-| [clockBasic](https://github.com/Godoy94/clockBasic) | Relógio com o horário de Brasília em HTML, CSS e JavaScript | [Abrir demo](https://clock-basic.vercel.app) |
-| [changeColor](https://github.com/Godoy94/changeColor) | Página que troca a cor de fundo ao clique | [Abrir demo](https://change-color-three.vercel.app) |
-| [login-html](https://github.com/Godoy94/login-html) | Tela de login em HTML e CSS | [Abrir demo](https://login-html-eight.vercel.app) |
+| [web-clima-app](https://github.com/Godoy94/web-clima-app) | Clima Agora: previsão do tempo em React | [Abrir demo](https://clima-app-silk.vercel.app) |
+| [web-financial-education](https://github.com/Godoy94/web-financial-education) | Cálculos de educação financeira em HTML, CSS (Bootstrap 4) e JavaScript | [Abrir demo](https://financial-education-two.vercel.app) |
+| [js-simple-counter](https://github.com/Godoy94/js-simple-counter) | Contador simples em HTML | [Abrir demo](https://simple-counter-kohl.vercel.app) |
+| [react-my-drums](https://github.com/Godoy94/react-my-drums) | Bateria virtual no navegador em HTML, CSS e JavaScript | [Abrir demo](https://my-drums.vercel.app) |
+| [react-whats-clone](https://github.com/Godoy94/react-whats-clone) | Clone do layout do WhatsApp Web em HTML e CSS | [Abrir demo](https://whats-clone-one.vercel.app) |
+| [js-clock-basic](https://github.com/Godoy94/js-clock-basic) | Relógio com o horário de Brasília em HTML, CSS e JavaScript | [Abrir demo](https://clock-basic.vercel.app) |
+| [js-change-color](https://github.com/Godoy94/js-change-color) | Página que troca a cor de fundo ao clique | [Abrir demo](https://change-color-three.vercel.app) |
+| [angular-login](https://github.com/Godoy94/angular-login) | Tela de login em HTML e CSS | [Abrir demo](https://login-html-eight.vercel.app) |
 
 ---
 
