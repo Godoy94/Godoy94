@@ -194,7 +194,7 @@ Projetos publicados e disponíveis para abrir direto no navegador:
 | [js-simple-counter](https://github.com/Godoy94/js-simple-counter) | Contador simples em HTML | [Abrir demo](https://simple-counter-kohl.vercel.app) |
 | [react-my-drums](https://github.com/Godoy94/react-my-drums) | Bateria virtual no navegador em HTML, CSS e JavaScript | [Abrir demo](https://my-drums.vercel.app) |
 | [react-whats-clone](https://github.com/Godoy94/react-whats-clone) | Clone do layout do WhatsApp Web em HTML e CSS | [Abrir demo](https://whats-clone-one.vercel.app) |
-| [js-clock-basic](https://github.com/Godoy94/js-clock-basic) | Relógio com o horário de Brasília em HTML, CSS e JavaScript | [Abrir demo](https://clock-basic.vercel.app) |
+| [angular-clock-basic](https://github.com/Godoy94/angular-clock-basic) | Relógio mundial e suíte de tempo em Angular 22, com o horário de Brasília digital e analógico, relógios mundiais, cronômetro, temporizador e alarmes | [Abrir demo](https://clock-basic.vercel.app) |
 | [js-change-color](https://github.com/Godoy94/js-change-color) | Página que troca a cor de fundo ao clique | [Abrir demo](https://change-color-three.vercel.app) |
 | [angular-login](https://github.com/Godoy94/angular-login) | Tela de login em HTML e CSS | [Abrir demo](https://login-html-eight.vercel.app) |
 
